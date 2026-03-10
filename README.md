@@ -33,13 +33,10 @@ Os dados foram processados com **Pandas**, visualizados com **Plotly/Seaborn** e
    git clone [https://github.com/dosSantosCristian/imersao-dados-python-alura.git](https://github.com/dosSantosCristian/imersao-dados-python-alura.git)
    
 2. Acesse a pasta do projeto:
-  ```bash
 cd imersao-dados-python-alura
 
 3. Instale as dependências:
-  ```bash
 pip install -r requirements.txt
 
 4. Execute o dashboard:
-  ```bash
 streamlit run app.py
